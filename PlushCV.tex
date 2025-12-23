@@ -1,0 +1,288 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PlushCV - One Page Two Column Resume
+% LaTeX Template
+% Version 1.0 (11/28/2021)
+%
+% Author:
+% Shubham Mazumder (http://mazumder.me)
+%
+% Hacked together from:
+% https://github.com/deedydas/Deedy-Resume
+%
+% IMPORTANT: THIS TEMPLATE NEEDS TO BE COMPILED WITH XeLaTeX
+%
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% 
+% TODO:
+% 1. Figure out a smoother way for the document to flow onto the next page.
+% 3. Add more icon options 
+% 4. Fix hacky left alignment on contact line
+% 5. Remove Hacky fix for awkward extra vertical space
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% CHANGELOG:
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Known Issues:
+% 1. Overflows onto second page if any column's contents are more than the vertical limit.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%Icons:
+%%Main: https://icons8.com/icons/carbon-copy
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{plushcv}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     TITLE NAME
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\namesection{Arkajyoti}{Bhattacharyay}{Full Stack Software Engineer | DevOps Engineer}{\contactline{\href{https://maps.app.goo.gl/c2zWae1iznj9diJo8}{West Bengal, India}}{\href{https://www.github.com/arkawick}{arkawick}}{\href{https://www.linkedin.com/in/arkajyoti-bhattacharyay/}{arkajyoti}}{\href{mailto:arka4kgec@gmail.com}{arka4kgec@gmail.com}}{\href{tel:+919330436509}{9330436509}}}
+
+% \namesection{Firstname}{Lastname}{Full Stack Software Engineer}{\contactline{\href{https://www.mazumder.me}{mazumder.me}}{\href{https://www.github.com/sansquoi}{sansquoi}}{\href{https://www.linkedin.com/mazumders}{mazumders}}{\href{mailto:shubham.mazumder@gmail.com}{first.last@email.com}}{\href{tel:+1999999999}{9999999999}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN ONE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{minipage}[t]{0.70\textwidth} 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     ABOUT
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{About}
+% \runsubsection{Weyland Yutani Industries}
+% \descript{| Program Manager}
+% \location{May 2021 – Current | Tokyo, Japan}
+% \vspace{\topsep} % Hacky fix for awkward extra vertical space
+\begin{tightemize}
+\sectionsep
+\item Passionate about building scalable and efficient applications, I specialize in full-stack development with Java (Spring Boot), React.js, and Python frameworks. With a strong background in backend and frontend technologies, I craft robust solutions that enhance user experience and system performance.
+\item Beyond development, I have hands-on experience in DevOps, streamlining CI/CD pipelines with Jenkins and automating deployments for seamless delivery. 
+\end{tightemize}
+\sectionsep
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EXPERIENCE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Experience}
+
+
+\runsubsection{L\&T Technology Services}
+\descript{| Full Stack Software Engineer | DevOps Engineer}
+\location{Sept 2023 – Current | Mysuru, Karnataka, India}
+% \vspace{\topsep} % Hacky fix for awkward extra vertical space
+\begin{tightemize}
+\sectionsep
+\item To develop and enhance a user-friendly web application, utilizing React.js for the frontend, Spring Boot for the backend, and Web API for seamless communication, enabling users to efficiently select products and check out their basket.
+
+\item DevOps Implementation Using Jenkins and Python to Achieve Automation for An Inhouse LTTS Tool “Safex”.
+
+\item To fix issues of python and shell script involving parsing and data extraction from JSON and XML, multiple functionalities of Bitbucket, Jfrog Artifactory’s Repositories and Release Bundles APIs.
+
+\item ARXML Automation Process to make Vector Davinci Tool compatible ARXML output files from network ARXML file and text/excel input for Inter and Intra domain ECU components respectively.
+
+\item Web App Dashboard to Display and Export Data for a POC. The goal of the Project was to automate the process of uploading the various test case related data to the separate collections of a database with Tkinter desktop application GUI and to display the predefined results as tables and to export them with Django web application. 
+
+\end{tightemize}
+\sectionsep
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Projects
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Projects}
+
+\runsubsection{STOCK PRICE FORECASTING USING HYBRID LSTM MODEL AND ITS COMPARISON STUDY WITH OTHER EXISTING MODELS}
+\descript{| PYTHON | TENSORFLOW | DATA SCIENCE | FLASK | STREAMLIT | MACHINE LEARNING}
+\location{2023}
+\begin{tightemize}
+\item RNN, LSTM algorithms are used to predict future stock prices. Traditional Machine Learning Methods, Time Series Analysis Methods, Deep Learning, and Neural Networks algorithms are tested, analyzed, and reviewed. The best algorithms will be determined for the final prediction model. 
+\item A frontend made of HTML, CSS, JS is used to show the results of Python backend of the Machine Learning models with the help of Flask and Streamlit frameworks. 
+
+\end{tightemize}
+\sectionsep
+
+\runsubsection{TRAVEL BOOKING WEBSITE}
+\descript{| DJANGO3 | PYTHON | HTML | CSS | JS | AJAX}
+\location{2022}
+\begin{tightemize}
+\item A travel booking website with an interactive frontend section of Home, Contact and Destinations, Login, Registrations combined with a user authentication system where a user can see the desired location.  
+
+\end{tightemize}
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     AWARDS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{Awards} 
+% \begin{tabular}{rll}
+% 2020	     & Finalist & Lorem Ipsum\\
+% 2018	     & $2^{nd}$ & Dolor Sit Amet\\
+% 2015	     & Finalist  & Cras posuere\\
+% \\
+% \end{tabular}
+% \sectionsep
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN TWO
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{minipage} 
+\hfill
+\begin{minipage}[t]{0.27\textwidth} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     SKILLS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Skills}
+\subsection{Programming}
+\sectionsep
+\location{Proficient:}
+Java \textbullet{} Python \textbullet{} C \textbullet{} SQL \\ Shell Scripting \textbullet{} HTML \textbullet{} CSS \\
+\sectionsep
+\location{Experienced:}
+React.js \textbullet{} C\# \textbullet{} C++ \textbullet{} Groovy\\
+\sectionsep
+\location{Familiar:}
+JavaScript \textbullet{} AJAX \textbullet{} JQuery\\
+\sectionsep
+% \sectionsep
+\subsection{Databases}
+\sectionsep
+MySQL \textbullet{} MongoDB \textbullet{} PostgreSQL\\
+\sectionsep
+\subsection{Frameworks}
+\sectionsep
+Spring Boot \textbullet{} Django \textbullet{} Flask \\
+\sectionsep
+% \sectionsep
+\subsection{Tools/Platforms}
+\sectionsep
+Git \textbullet{} Jenkins \textbullet{} AWS \textbullet{} Azure    \\ JFrog Artifactory \textbullet{} Bitbucket \\  XAMPP \textbullet{} Conan \textbullet{} CMake \textbullet{} Bazel\\
+
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Education} 
+\subsection{Kalyani Government \\ Engineering College}
+\descript{B.Tech in Computer Science \\ and Engineering}
+\location{July 2019 - June 2023 | Kalyani, Nadia}
+\location{ CGPA: 9.36 / 10 }
+
+\sectionsep
+\subsection{Kalyani University \\ Experimental High School}
+\descript{Science}
+\location{June 2017 - July 2019 | Kalyani, Nadia}
+\location{ AIR: 388 \textbullet{} KVPY 2018 SA Stream }
+\location{ Aggregate: 94\% }
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Training & Certification
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Certifications}
+
+• AWS Generative AI Learning Plan for Developers, AWS \\
+• Google IT Support Specialization, Coursera \\
+• Deep Learning Specialization, Coursera
+
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     LANGUAGES
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Languages}
+
+• English • Bengali • Hindi \\ • Kannada
+
+\sectionsep
+
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %     REFERENCES
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{References} 
+% \href{https://www.linkedin.com/company/john-doe/}{\textbf{John Doe}, Senior Software Developer, Tyrell Corp}
+% \begingroup
+% \setbox0=\hbox{
+% \includegraphics[scale=0.1,trim={0 1cm 0cm 0cm}]{icons/main/mail.png}\hspace{0.3cm} john.doe@email.com
+% }
+% \parbox{\wd0}{\box0}
+% \endgroup
+% \begingroup
+% \setbox0=\hbox{
+% \includegraphics[scale=0.1,trim={0 1.25cm -0.4cm 0cm}]{icons/main/phone.png}\hspace{0.3cm}+19999999999
+% }
+% \parbox{\wd0}{\box0}\endgroup
+% \\
+% \sectionsep
+% \href{https://www.linkedin.com/company/john-doe/}{\textbf{Jane Doe}}, Senior Software Developer, Primatech 
+% \\
+% \begingroup
+% \setbox0=\hbox{
+% \includegraphics[scale=0.1,trim={0 1cm 0cm 0cm}]{icons/main/mail.png}\hspace{0.3cm} jane.doe@email.com
+% }
+% \parbox{\wd0}{\box0}
+% \endgroup
+% \begingroup
+% \setbox0=\hbox{
+% \includegraphics[scale=0.1,trim={0 1.25cm -0.4cm 0cm}]{icons/main/phone.png}\hspace{0.3cm}+19999999999
+% }
+% \parbox{\wd0}{\box0}\endgroup
+% \\
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     COURSEWORK
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{Coursework}
+
+% \subsection{Graduate}
+% Graduate Algorithms \textbullet{}\\ 
+% Advanced Computer Architecture \textbullet{}\\ 
+% Operating Systems \textbullet{}\\ 
+% Artificial Intelligence \textbullet{}\\
+% Visualization For Scientific Data \\
+% \sectionsep
+
+% \subsection{Undergraduate}
+
+% Database Management Systems \textbullet{}\\
+% Object Oriented Analysis and Design \textbullet{}\\
+% Artificial Intelligence and Expert Systems \textbullet{}\\
+% Scripting Languages and Web Tech \textbullet{}\\
+% Software Engineering \\
+
+\end{minipage} 
+\end{document}  \documentclass[]{article}
+
